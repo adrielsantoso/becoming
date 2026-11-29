@@ -46,12 +46,24 @@ Husserl's charge against modern science since Galileo. Galileo split the qualiti
 *Close to:* small and large worlds, since an algorithm's fixed formal world is a small world standing in for a large one.
 *Source:* Berghofer, Goyal & Wiltsche, "Husserl, the mathematization of nature, and the informational reconstruction of quantum theory", *Continental Philosophy Review* 54(4): 413 to 436 (2021), doi:10.1007/s11007-020-09523-8, section "Husserl on mathematization", with its footnotes quoting the Crisis (Husserl 1970), pp. 44, 49 (§9h) and 51.
 
+### Technosphere
+*Met in:* talking through the ladder's spheres · *Asked:* 30 Nov 2026 · *Bears on:* culture; Ω; open question 3
+
+Peter Haff's name for the world's technology taken as part of the Earth system, with dynamics of its own. Donges and colleagues describe his view as a three-stratum picture in which the technosphere runs largely independently of human intentions, so that human agency is strongly constrained by it.
+
+- **C** Haff: the technosphere follows its own dynamics, largely apart from what people intend.
+- **C** Donges, Lucht, Müller-Hansen and Steffen call that an extreme position, at odds with the humanistic view behind talk of sustainability. They propose instead that social agents and technical things coevolve, together with the socio-cultural and biophysical spheres, and model this as complex adaptive networks.
+
+*Close to:* the glossary's Branch and closure test, and open question 3: would a technosphere whose record builds the machinery that reads it be a new tier, rather than a branch of culture?
+*Source:* Donges, Lucht, Müller-Hansen & Steffen, "The technosphere in Earth system analysis: a coevolutionary perspective", *The Anthropocene Review* 4(1): 23 to 33 (2017), arXiv:1704.06476, the abstract.
+
 ## Not yet verified
 
 - **Kant's own words.** The Critique of Judgment (§§64 to 66, on natural purposes) has not been opened. The Kantian whole above is as Roli, Jaeger and Kauffman state it.
 - **Savage's own meaning.** *The Foundations of Statistics* (1954) has not been opened. Savage used small worlds for decision problems; whether Jaeger and colleagues' use of "large world" for an organism's surroundings matches his is unchecked.
 - **Relevance realization at its source.** Vervaeke, Lillicrap & Richards, "Relevance realization and the emerging framework in cognitive science", *Journal of Logic and Computation* 22 (2012), has not been opened.
 - **The words "surreptitious substitution".** The idea is checked; the exact phrase is not. No opened Source prints it: Berghofer, Goyal and Wiltsche speak of a "partial substitution", and the SEP entry "Edmund Husserl" (Zahavi, 2025, §6 "The lifeworld") covers Galileo and the life-world without it. It is thought to be from §9h in David Carr's 1970 translation of the Crisis, which has not been opened.
+- **Haff in his own words.** "Humans and technology in the Anthropocene: Six rules", *The Anthropocene Review* 1(2): 126 to 136 (2014), doi:10.1177/2053019614530575, has not been opened, so neither his definition of what the technosphere includes nor his six rules are checked. His later chapter "Technosphere" is on PhilArchive, which refused an automated fetch. Donges et al. 2017 was read only as far as its abstract; its PDF text could not be extracted.
 - **Ihde's objection.** Don Ihde argues that Husserl's Galileo is too intellectual and leaves out his instruments, such as the telescope. Seen only in a search result's abstract (*Husserl Studies*, doi:10.1007/s10743-016-9204-x), not opened.
 
 <!-- One block per term:
