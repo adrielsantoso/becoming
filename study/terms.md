@@ -14,6 +14,16 @@ An organised being whose parts exist for and by means of the whole: each part is
 *Close to:* the glossary's closure test, which also asks whether something produces the machinery that keeps it going.
 *Source:* Roli, Jaeger & Kauffman, "How Organisms Come to Know the World: Fundamental Limits on Artificial General Intelligence", *Frontiers in Ecology and Evolution* 9 (2022), doi:10.3389/fevo.2021.806283, §3 "Bio-Agency: Contrasting Organisms to AI Agents".
 
+### Relevance realization
+*Met in:* (where you met it) · *Asked:* 29 Nov 2026 · *Bears on:* mind; open questions 3 and 5
+
+The ongoing process by which a living being picks out what matters in a large world: it turns ill-defined problems into well-defined ones, the move from a large world to a small one. Jaeger and colleagues take the frame problem, in its most general form, to be this problem of relevance. It works by balancing opposed pulls, which they call opponent processing: exploration against exploitation, generality against specialization, focusing against diversifying, efficiency against resilience. It is never finished.
+
+- **C** It cannot be fully formalized, because it is itself the act of formalizing. So an algorithm cannot do it on its own.
+
+*Close to:* small and large worlds; the Kantian whole, since §7 ties relevance realization to autopoiesis, anticipation and adaptation.
+*Source:* Jaeger, Riedl, Djedovic, Vervaeke & Walsh 2024 (full reference under Small and large worlds), the abstract, §1 "Introduction", §3 "Relevance realization" and §8 "Conclusion". The paper credits the term to Vervaeke, Lillicrap & Richards (2012) and Vervaeke & Ferraro (2013); Vervaeke is one of its own authors.
+
 ### Small and large worlds
 *Met in:* (where you met it) · *Asked:* 29 Nov 2026 · *Bears on:* mind; open questions 3 and 5
 
@@ -26,10 +36,23 @@ Jaeger and colleagues use them to separate organisms from algorithms. An algorit
 *Close to:* the Kantian whole; the same group of authors uses both to argue that organisms are not algorithms.
 *Source:* Jaeger, Riedl, Djedovic, Vervaeke & Walsh, "Naturalizing relevance realization: why agency and cognition are fundamentally not computational", *Frontiers in Psychology* 15 (2024), doi:10.3389/fpsyg.2024.1362658, §1 "Introduction", §8 "Conclusion" and footnote 9.
 
+### Surreptitious substitution
+*Met in:* Husserl, *The Crisis of European Sciences* · *Asked:* 29 Nov 2026 · *Bears on:* Α and matter; how any tier is described
+
+Husserl's charge against modern science since Galileo. Galileo split the qualities of things into primary ones (shape, number, motion), which can be put into mathematics, and secondary ones (colour, taste, smell), which cannot, and took the second kind for unreal. Mathematical constructions were then put in place of the world as we actually experience it, which Husserl calls the life-world. The swap is surreptitious because it goes unnoticed: a method for representing nature comes to be taken for nature's true being, and the life-world it was built from is forgotten. Husserl does not object to mathematizing nature as such, only to forgetting what the mathematics rests on. The heading of §9h names this loss: the life-world as the forgotten meaning-fundament of natural science.
+
+- **C** Berghofer, Goyal and Wiltsche largely accept the charge and turn it on realist readings of quantum theory, such as taking Hilbert space or configuration space as literally real.
+
+*Close to:* small and large worlds, since an algorithm's fixed formal world is a small world standing in for a large one.
+*Source:* Berghofer, Goyal & Wiltsche, "Husserl, the mathematization of nature, and the informational reconstruction of quantum theory", *Continental Philosophy Review* 54(4): 413 to 436 (2021), doi:10.1007/s11007-020-09523-8, section "Husserl on mathematization", with its footnotes quoting the Crisis (Husserl 1970), pp. 44, 49 (§9h) and 51.
+
 ## Not yet verified
 
 - **Kant's own words.** The Critique of Judgment (§§64 to 66, on natural purposes) has not been opened. The Kantian whole above is as Roli, Jaeger and Kauffman state it.
 - **Savage's own meaning.** *The Foundations of Statistics* (1954) has not been opened. Savage used small worlds for decision problems; whether Jaeger and colleagues' use of "large world" for an organism's surroundings matches his is unchecked.
+- **Relevance realization at its source.** Vervaeke, Lillicrap & Richards, "Relevance realization and the emerging framework in cognitive science", *Journal of Logic and Computation* 22 (2012), has not been opened.
+- **The words "surreptitious substitution".** The idea is checked; the exact phrase is not. No opened Source prints it: Berghofer, Goyal and Wiltsche speak of a "partial substitution", and the SEP entry "Edmund Husserl" (Zahavi, 2025, §6 "The lifeworld") covers Galileo and the life-world without it. It is thought to be from §9h in David Carr's 1970 translation of the Crisis, which has not been opened.
+- **Ihde's objection.** Don Ihde argues that Husserl's Galileo is too intellectual and leaves out his instruments, such as the telescope. Seen only in a search result's abstract (*Husserl Studies*, doi:10.1007/s10743-016-9204-x), not opened.
 
 <!-- One block per term:
 ### Term
