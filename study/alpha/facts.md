@@ -16,19 +16,24 @@ The seven parts of an entry, asked about Α.
 
 ## Chunks
 
-One sitting each, in this order.
+One sitting each (20 to 30 minutes), in this order. Chunk 3 was split into 3a to 3f on 29 Nov 2026, because §1 to §3.4 was too much for one sitting.
 
 | # | Reading | Length | Look for |
 |---|---|---|---|
 | 1 | ★ Fay Dowker, "Past, Present and Future: The Science of Time" (talk), https://www.youtube.com/watch?v=LAFymPdAg5I | one talk | The whole picture, before any detail. Done 26 Nov; facts below come from its auto-generated transcript, with timestamps. |
 | 2 | Fay Dowker, "The birth of spacetime atoms as the passage of time" (2014), https://arxiv.org/abs/1405.3492 | short paper | Questions 2, 3 and 4. The core of the entry. Done 26 Nov. |
-| 3 | Fay Dowker, "Causal sets and the deep structure of spacetime" (2005), https://arxiv.org/abs/gr-qc/0508109, §1 to §3.4 | sections | What a causal set is, and "the problem of Now". |
+| 3a | Fay Dowker, "Causal sets and the deep structure of spacetime" (2005), https://arxiv.org/abs/gr-qc/0508109, §1 Introduction | one section | Why causality and discreteness, and the questions the paper will ask. |
+| 3b | Dowker 2005, §2.1 "The causal set" and §2.2 "An analogy: discrete matter" | two short sections | What a causal set is (a locally finite partial order) and its family-tree words; the box of atoms as a picture of a discrete thing that looks continuous. |
+| 3c | Dowker 2005, §2.3 "Discrete spacetime" | one section | Sprinkling, order plus number giving geometry, the Planck scale, and the Hauptvermutung. The four Detours below were asked here. |
+| 3d | Dowker 2005, §2.4 "Reassessed in a quantal light" and the opening of §3 "Dynamics" | one section and an opening | One causal set or many, coarse-graining, and why most causal sets look nothing like spacetime, so a dynamics is needed. |
+| 3e | Dowker 2005, §3.1 "A histories framework for quantum causal sets" and §3.2 "A classical warm up" | two sections | Why a sum over histories, and the classical sequential growth models of Rideout and Sorkin. |
+| 3f | Dowker 2005, §3.3 "The problem of general covariance" and §3.4 "The problem of Now" | two sections | Labels are not physical, and what growth says about "here and now". The end of chunk 3. |
 | 4 | Ellis & Rothman, "Time and Spacetime: The Crystallizing Block Universe" (2010), https://arxiv.org/abs/0912.0808, §1 to §4 | sections | A second, non-causal-set view where the future is open. |
 | 5 | Carlo Rovelli, "Forget time" (2009), https://arxiv.org/abs/0903.3832 | essay | The counterweight: time is not fundamental. |
 | 6 | Philipp Höhn & Augustin Vanrietvelde, "How to switch between relational quantum clocks" (2020, New J. Phys.), https://arxiv.org/abs/1810.04153 | paper, about 26 pages; two sittings | A third view of time beside Dowker's and Rovelli's: time as a relation between quantum systems, with no clock outside them. Written for readers new to the problem of time. For question 4. |
-| 7 | Philipp Höhn, "Reflections on the information paradigm in quantum and gravitational physics" (2017), https://arxiv.org/abs/1706.06882 | essay, 23 pages | Spacetime as a "locally finite network" of degrees of freedom exchanging information: the bridge to the causal set of chunk 3. |
+| 7 | Philipp Höhn, "Reflections on the information paradigm in quantum and gravitational physics" (2017), https://arxiv.org/abs/1706.06882 | essay, 23 pages | Spacetime as a "locally finite network" of degrees of freedom exchanging information: the bridge to the causal set of chunk 3 (3a to 3f). |
 | 8 | The edge of Α: Penrose (2006) and the Particle Data Group's "Big-Bang Cosmology" review, §22.3 | two short readings | Where Α ends and matter begins. |
-| + | Optional: Fay Dowker, "If Time had no Beginning" (seminar), https://www.youtube.com/watch?v=Am4Vzn8rEfw, linked from her Imperial profile | one seminar; after chunk 3 | Open question 6: is there a first spacetime atom, or does Α go down forever? Not yet watched by Claude. |
+| + | Optional: Fay Dowker, "If Time had no Beginning" (seminar), https://www.youtube.com/watch?v=Am4Vzn8rEfw, linked from her Imperial profile | one seminar; after chunk 3f | Open question 6: is there a first spacetime atom, or does Α go down forever? Not yet watched by Claude. |
 | + | Optional: Rideout & Sorkin (1999), Krioukov et al. (2012), Ahmed et al. (2004) | dip in | The growth rules; an image; the one testable prediction. |
 | + | Optional: Höhn, "Switching internal times and a new perspective on the 'wave function of the universe'" (2019), https://arxiv.org/abs/1811.00611 | paper, 14 pages; after chunk 6 | The clock idea applied to a model of the whole universe: the Höhn reading closest to the origin. |
 
@@ -100,7 +105,7 @@ Timestamps are from the YouTube video. The transcript is machine-made and garble
 Things the readings assume, noted when they came up. Not in textbook order, on purpose. Name a term you met and did not know, and it gets a block here.
 
 ### Lorentzian manifold
-*Met in:* chunk 3, §2.3 · *Asked:* 27 Nov 2026
+*Met in:* chunk 3c, §2.3 · *Asked:* 27 Nov 2026
 
 A manifold is a space that may be curved overall but looks like ordinary flat space in any small patch, the way Earth's surface looks flat from a field. A metric is a rule that gives the distance, or the time, between nearby points. It is Lorentzian when exactly one direction, time, carries the opposite sign from the others. That one sign is what makes light cones. A region's 4-volume is ∫ √(−g) d⁴x: d⁴x is a tiny coordinate box, √(−g) converts it to true volume (g is the metric's determinant, which is negative for a Lorentzian metric), and the integral adds the boxes up. The answer does not depend on the coordinates.
 
@@ -108,7 +113,7 @@ A manifold is a space that may be curved overall but looks like ordinary flat sp
 *One source:* S. Carroll, *Lecture Notes on General Relativity* (arXiv gr-qc/9712019), §1 (the minus sign and the name "Lorentzian") and §2 (manifolds; the volume element, eq. 2.48).
 
 ### Causal curve and the causal past J⁻(p)
-*Met in:* chunk 3, §2.3 · *Asked:* 27 Nov 2026
+*Met in:* chunk 3c, §2.3 · *Asked:* 27 Nov 2026
 
 A curve's tangent vector is its direction of travel at each moment. A path is timelike where it goes slower than light, null where it goes exactly at light speed, and spacelike where it would go faster. A causal curve is never spacelike: something could actually travel along it. J⁻(p), the causal past of p, is every point q from which a causal curve reaches p: everything that could have influenced p. J⁺(p), the causal future, is the reverse. q ∈ J⁻(p) reads "q is in the causal past of p". These sets are the light cones of p and their insides.
 
@@ -116,7 +121,7 @@ A curve's tangent vector is its direction of travel at each moment. A path is ti
 *One source:* Carroll, *Lecture Notes on General Relativity*, §1 (light cones; timelike, null and spacelike separation; the tangent vector of a path).
 
 ### Poisson process
-*Met in:* chunk 3, §2.3 · *Asked:* 27 Nov 2026
+*Met in:* chunk 3c, §2.3 · *Asked:* 27 Nov 2026
 
 A way of placing points at random with two rules. Points land independently of each other. The number in any region is random, with an average fixed by the region's size. If that average is N, the chance of finding exactly n points is Nⁿ e^(−N) / n!. So even a region "worth" 2 elements is empty about 14% of the time (e^(−2) ≈ 0.135).
 
@@ -124,7 +129,7 @@ A way of placing points at random with two rules. Points land independently of e
 *One source:* Wikipedia, "Poisson point process", the section on the homogeneous process (opened 27 Nov 2026). The 14% is my calculation from its formula.
 
 ### Units with c = 1, and the Planck length
-*Met in:* chunk 3, §2.3 · *Asked:* 27 Nov 2026
+*Met in:* chunk 3c, §2.3 · *Asked:* 27 Nov 2026
 
 Setting c = 1 means measuring time and distance in matching units, such as seconds and light-seconds. Light then moves one unit of distance per unit of time, and c drops out of the formulas. G is Newton's gravitational constant and ħ is Planck's constant divided by 2π. Dowker's Planck length is l_p = √(κħ) with κ = 8πG. With c put back it is √(8πGħ/c³) ≈ 8.1 × 10⁻³⁵ m, about five times the more common √(Għ/c³) ≈ 1.6 × 10⁻³⁵ m. The fundamental volume is V_f = ν l_p⁴, a 4-volume (length³ × time, and time is a length once c = 1), with ν a number near 1 that nobody knows yet.
 
