@@ -9,7 +9,6 @@ The universe becoming, told tier by tier from Α to Ω, grounded in what we know
 - `src/content/entries/`: one Markdown file for each tier.
 - `src/content/branches/`: one folder per tier, one Markdown file for each branch.
 - `study/`: fact sheets, one folder per tier, with a subfolder for each branch.
-- `library/`: slow reading paths on one topic each, for a lifetime, such as [religion](library/religion.md).
 
 ## Commands
 

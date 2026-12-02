@@ -24,7 +24,7 @@ A public site that tells the universe's story tier by tier, from Α to Ω. Read 
 
 ## Study files
 
-`study/<tier>/facts.md` is the fact sheet, and `study/<tier>/<branch>/facts.md` a branch's. A fact sheet lists only Sources that were actually opened, says where in each Source a fact is, marks each fact E (Established) or C (Contested), and keeps a "Not yet verified" list. Its Detours section holds background the owner asked about while reading, one block per term, added only when asked, each checked against an opened Source. `study/terms.md` holds terms met while reading that belong to no single reading, one block per term in the same way; a term moves from there into `GLOSSARY.md` only with the owner's approval. `library/<topic>.md` is a slow, lifelong reading path on one topic beyond any single entry, with every reading checked against an opened page and the rest listed as not yet verified.
+`study/<tier>/facts.md` is the fact sheet, and `study/<tier>/<branch>/facts.md` a branch's. A fact sheet lists only Sources that were actually opened, says where in each Source a fact is, marks each fact E (Established) or C (Contested), and keeps a "Not yet verified" list. Its Detours section holds background the owner asked about while reading, one block per term, added only when asked, each checked against an opened Source. `study/terms.md` holds terms met while reading that belong to no single reading, one block per term in the same way; a term moves from there into `GLOSSARY.md` only with the owner's approval.
 
 ## Commands
 
