@@ -14,6 +14,26 @@ An organised being whose parts exist for and by means of the whole: each part is
 *Close to:* the glossary's closure test, which also asks whether something produces the machinery that keeps it going.
 *Source:* Roli, Jaeger & Kauffman, "How Organisms Come to Know the World: Fundamental Limits on Artificial General Intelligence", *Frontiers in Ecology and Evolution* 9 (2022), doi:10.3389/fevo.2021.806283, §3 "Bio-Agency: Contrasting Organisms to AI Agents".
 
+### Lifeworld
+*Met in:* talking through the self, community and world triangle · *Asked:* 2 Dec 2026 · *Bears on:* culture; how culture's spheres split
+
+The lived background of shared, culturally grounded understandings that people draw on when they talk and act together. Habermas, in *The Theory of Communicative Action* (1981), sets it against the **system**. In the lifeworld, people coordinate by reaching understanding through talk, which he calls communicative action, and that talk does three jobs: it passes on and renews cultural knowledge, it holds people together in social integration and solidarity, and it is how people form their identities. In the system, coordination passes to **steering media** such as money and power, which bypass talk aimed at agreement. When those media take over what talk used to coordinate, Habermas calls it the **colonization** of the lifeworld, and its costs are social pathologies.
+
+- **C** Habermas: the economy and the state are systems, run by money and power rather than by understanding, so they stand apart from the lifeworld.
+
+*Close to:* surreptitious substitution, which uses the same word for Husserl's world as we actually experience it; the organon model; the three sides of the self, community and world triangle drawn on 2 Dec 2026 (meaning, belonging, identity), which match the three jobs.
+*Source:* Wikipedia, "The Theory of Communicative Action", the lead and the sections "Volume 1" and "Volume 2"; Wikipedia, "Lifeworld", section "Sociology"; both opened 2 Dec 2026.
+
+### Organon model
+*Met in:* talking through the self, community and world triangle · *Asked:* 2 Dec 2026 · *Bears on:* culture; the mind-culture bridge
+
+Karl Bühler's model of language as a tool (Greek *organon*), from *Sprachtheorie* (1934; English 1990, *The Theory of Language*, trans. Donald Fraser Goodwin). Bühler called it a three-foundations scheme: oneself, to the other, about things. A sign does three jobs: it expresses (*Ausdruck*), it appeals (*Appell*), and it represents (*Darstellung*).
+
+- **C** Its three anchors as the axioms of the noosphere's perspectives: I, you and it. A reading from conversation, found in no Source. On this reading "we" is not an axiom: grammar counts "we" as first person, and many languages have two words for it, one that includes the person addressed and one that does not (clusivity).
+
+*Close to:* Buber's *I and Thou* (1923), which contrasts meeting another as a Thou with handling an It; the lifeworld; the RNA world, where language is the bridge from mind to culture.
+*Source:* Wikipedia, "Organon model", the lead and section "Background"; Wikipedia, "Grammatical person", the lead and section "Inclusive/exclusive distinction"; Wikipedia, "I and Thou", section "Premise"; all opened 2 Dec 2026.
+
 ### Relevance realization
 *Met in:* (where you met it) · *Asked:* 29 Nov 2026 · *Bears on:* mind; open questions 3 and 5
 
@@ -23,6 +43,17 @@ The ongoing process by which a living being picks out what matters in a large wo
 
 *Close to:* small and large worlds; the Kantian whole, since §7 ties relevance realization to autopoiesis, anticipation and adaptation.
 *Source:* Jaeger, Riedl, Djedovic, Vervaeke & Walsh 2024 (full reference under Small and large worlds), the abstract, §1 "Introduction", §3 "Relevance realization" and §8 "Conclusion". The paper credits the term to Vervaeke, Lillicrap & Richards (2012) and Vervaeke & Ferraro (2013); Vervaeke is one of its own authors.
+
+### RNA world
+*Met in:* talking through what joins mind to culture · *Asked:* 2 Dec 2026 · *Bears on:* life; culture; how a tier begins
+
+The leading hypothesis for how life began. Before DNA and proteins, self-replicating RNA molecules did both of the jobs that later split between them: RNA can store and copy genetic information, as DNA does, and some RNA molecules, called ribozymes, can catalyse chemical reactions, as proteins do. RNA that processes itself was found in the 1980s. Alexander Rich first proposed the idea in 1962, and Walter Gilbert named it in 1986.
+
+- **C** It is the most favoured account of how life began, but even its supporters agree the evidence does not yet rule out the others.
+- **C** Religion as the RNA world of culture. A proposal from conversation on 2 Dec 2026, found in no Source. Before culture's jobs split into separate institutions such as law, science, art and politics, early religion did two of them at once, as RNA did: myth stored a group's values, and ritual enacted them and held the group together. On this reading the DNA-like bridge from mind to culture is symbolic storage, first language and later writing, and religion is the first all-in-one form culture took on it. Against it: language came first, so religion rests on the bridge rather than being it; and religion keeps its own machinery going (priests, texts, rites that make new believers) without producing culture as a whole, which by the closure test makes it a branch of culture rather than a tier.
+
+*Close to:* the technosphere, another account of what culture builds on; the glossary's Branch and closure test; Donald's "external memory-store" in the library's religion path.
+*Source:* Wikipedia, "RNA world", the lead and the section "RNA as an enzyme", opened 2 Dec 2026.
 
 ### Small and large worlds
 *Met in:* (where you met it) · *Asked:* 29 Nov 2026 · *Bears on:* mind; open questions 3 and 5
@@ -64,6 +95,10 @@ Peter Haff's name for the world's technology taken as part of the Earth system, 
 - **Relevance realization at its source.** Vervaeke, Lillicrap & Richards, "Relevance realization and the emerging framework in cognitive science", *Journal of Logic and Computation* 22 (2012), has not been opened.
 - **The words "surreptitious substitution".** The idea is checked; the exact phrase is not. No opened Source prints it: Berghofer, Goyal and Wiltsche speak of a "partial substitution", and the SEP entry "Edmund Husserl" (Zahavi, 2025, §6 "The lifeworld") covers Galileo and the life-world without it. It is thought to be from §9h in David Carr's 1970 translation of the Crisis, which has not been opened.
 - **Haff in his own words.** "Humans and technology in the Anthropocene: Six rules", *The Anthropocene Review* 1(2): 126 to 136 (2014), doi:10.1177/2053019614530575, has not been opened, so neither his definition of what the technosphere includes nor his six rules are checked. His later chapter "Technosphere" is on PhilArchive, which refused an automated fetch. Donges et al. 2017 was read only as far as its abstract; its PDF text could not be extracted.
+- **Habermas beyond the opened pages.** His three worlds (objective, social, subjective), the validity claims tied to them, the phrase "linguistification of the sacred", and a triad of culture, society and personality were not on the opened pages. *The Theory of Communicative Action* itself was not opened.
+- **Bühler's pairing.** The opened page lists the three jobs and the three anchors but does not pair them. That expression goes with the speaker, appeal with the one addressed and representation with things is the usual reading, unchecked. *Sprachtheorie* was not opened.
+- **Gilbert's paper.** His 1986 paper in *Nature* that named the RNA world was not opened; it sits behind a sign-in page. The RNA world above is as Wikipedia states it, and the objections to it are unread.
+- **Religion as the source of later institutions.** The idea that law, science or even the categories of thought began inside religion is often traced to Durkheim's *The Elementary Forms of the Religious Life*. The opened Wikipedia page on the book does not say it, and the book was not opened.
 - **Ihde's objection.** Don Ihde argues that Husserl's Galileo is too intellectual and leaves out his instruments, such as the telescope. Seen only in a search result's abstract (*Husserl Studies*, doi:10.1007/s10743-016-9204-x), not opened.
 
 <!-- One block per term:
