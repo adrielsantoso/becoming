@@ -113,6 +113,11 @@ test("no em dashes in the writing", () => {
     ...readdirSync(BRANCHES, { recursive: true })
       .filter((f) => f.endsWith(".md"))
       .map((f) => join("src/content/branches", f)),
+    ...(existsSync(join(ROOT, "library"))
+      ? readdirSync(join(ROOT, "library"), { recursive: true })
+          .filter((f) => f.endsWith(".md"))
+          .map((f) => join("library", f))
+      : []),
     ...readdirSync(join(ROOT, "study"), { recursive: true })
       .filter((f) => f.endsWith(".md"))
       .map((f) => join("study", f)),

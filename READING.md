@@ -59,7 +59,7 @@ Path so far: pantheism → panentheism → process → growing block.
 
 ---
 
-The open questions are in [QUESTIONS.md](QUESTIONS.md).
+The open questions are in [QUESTIONS.md](QUESTIONS.md). Longer, lifelong paths on one topic are in `library/`, starting with [religion](library/religion.md).
 
 ## Ideas worth keeping
 
